@@ -21,7 +21,7 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, ChatPer
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes
 
 # BOT TOKEN
-TOKEN = "8866871135:AAHsxeJhsRTYAlDkilz9koBxgksWWxX7PPs"
+TOKEN = "8866871135:AAGQPEO-9bbaZgsBatLalhBYbJhtcUue_qs"
 
 # İZİNLİ TELEGRAM USER ID'LERİ (Sadece bunlar medya atabilir)
 IZINLI_KULLANICILAR = [8525000628, 8227432156]
